@@ -4,13 +4,24 @@ Automatic Custom Delivery Robot is a 4WD indoor robot prototype that carries sma
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 # Built With
-- ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)
-- ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-5-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
-- ![Arduino](https://img.shields.io/badge/Arduino-Uno%20%2B%20Nano-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-- ![OpenCV](https://img.shields.io/badge/OpenCV-ArUco%20%2B%20solvePnP-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-- ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
-- ![EasyOCR](https://img.shields.io/badge/EasyOCR-1.7.2-FF6F00?style=for-the-badge)
-- ![NumPy](https://img.shields.io/badge/NumPy-2.x-013243?style=for-the-badge&logo=numpy&logoColor=white)
-- ![Tkinter](https://img.shields.io/badge/Tkinter-GUI-3776AB?style=for-the-badge&logo=python&logoColor=white)
-- ![pySerial](https://img.shields.io/badge/pySerial-USB%20Serial-4B8BBE?style=for-the-badge)
+- ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+- ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+- ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+- ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+# Contributors
+* Farhan -E- Husnain 
+* Tanvir Bashar Aurpo
+* Md. Abu Zubayer 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+# Sample Visualizations
+![Robot driving demo](./Images/demo-driving.gif)
+![Robot arm demo](./Images/demo-arm.gif)
+![Inside the hardware](./Images/hardware-inside.jpg)
+![Circuit diagram](./Images/circuit-diagram.png)
+![Robot Control Panel](./Images/control-panel.png)
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
